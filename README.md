@@ -1,5 +1,7 @@
 # Redundant Lab Test Detector — MIMIC-IV 🧪
 
+![repo health](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/TasnimPuc/bd-rooftop-solar-calculator/main/.github/health/badge.json)
+
 Many inpatient lab tests are repeated routinely, and the repeat often comes back normal. This repo predicts, **from a
 patient's earlier results of the same test**, whether the next result will be **normal** (inside the lab's reference
 range). It then measures how many repeat tests could be skipped while staying safe, and which tests these are.
